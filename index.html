@@ -3,13 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BITTU BODY-HS !!</title>
+  <title>ABDULLAH • BITTU BODY-HS !!</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
     body {
       margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-      background-color: #121212;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top, #2e0628 0%, #09030a 75%);
       color: #ffffff;
       display: flex;
       justify-content: center;
@@ -18,48 +21,93 @@
       text-align: center;
     }
     .card {
-      background-color: #1e1e1e;
-      padding: 30px 20px;
-      border-radius: 14px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-      max-width: 360px;
-      width: 90%;
-      border: 1px solid #2e2e2e;
+      background: linear-gradient(150deg, #1b0619 0%, #0d030c 100%);
+      padding: 28px 22px;
+      border-radius: 20px;
+      max-width: 390px;
+      width: 100%;
+      border: 1.5px solid rgba(255, 0, 170, 0.6);
+      box-shadow: 0 0 30px rgba(255, 0, 170, 0.28), 0 14px 32px rgba(0, 0, 0, 0.8);
+    }
+    .avatar-box {
+      width: 135px;
+      height: 135px;
+      margin: 0 auto 16px auto;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, #ff00aa, #00f0ff, #ff00aa);
+      box-shadow: 0 0 22px rgba(255, 0, 170, 0.55);
+    }
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      background-color: #09030a;
+      display: block;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 0, 170, 0.16);
+      color: #ff66cc;
+      border: 1px solid rgba(255, 102, 204, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
     }
     h1 {
       font-size: 22px;
-      margin-top: 0;
-      margin-bottom: 10px;
-      color: #00e676;
+      margin: 0 0 8px 0;
+      color: #ff4dff;
+      text-shadow: 0 0 14px rgba(255, 77, 255, 0.5);
     }
     p {
       font-size: 14px;
-      color: #cccccc;
-      margin-bottom: 24px;
-      line-height: 1.5;
+      color: #e6cce4;
+      margin: 0 0 24px 0;
+      line-height: 1.6;
     }
     .btn {
-      display: inline-block;
-      background-color: #00c853;
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, #c20085 0%, #ff00aa 55%, #ff4da6 100%);
       color: #ffffff;
       text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 8px;
+      padding: 14px 20px;
+      border-radius: 12px;
       font-weight: bold;
       font-size: 16px;
-      transition: background-color 0.2s ease;
+      box-shadow: 0 6px 22px rgba(255, 0, 170, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
     }
     .btn:hover {
-      background-color: #00e676;
-      color: #000000;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 0, 170, 0.65);
+      filter: brightness(1.08);
+    }
+    .btn:active {
+      transform: translateY(0);
+    }
+    .footer-note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #a682a3;
     }
   </style>
 </head>
 <body>
   <div class="card">
+    <div class="avatar-box">
+      <img src="file_00000000839882118961a1a4a52e1f00.png" alt="ABDULLAH">
+    </div>
+    <div class="badge">NEON EDITION</div>
     <h1>BITTU BODY-HS !!</h1>
-    <p>নিচের বাটনে ক্লিক করে ফাইলটি ডাউনলোড করুন:</p>
+    <p>ফাইলটি ডাউনলোড করতে নিচের বাটনে ক্লিক করুন।</p>
     <a class="btn" href="BITTU BODY-HS !!.apk" download>Download APK</a>
+    <div class="footer-note">ABDULLAH • Direct Download</div>
   </div>
 </body>
 </html>
